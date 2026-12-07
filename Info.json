@@ -1,0 +1,12 @@
+{
+  "Id": "FlatFootedFix",
+  "DisplayName": "即时/回合切换措手不及修复 (Flat-Footed Fix)",
+  "Author": "Anorexia16",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.23.0",
+  "Requirements": [],
+  "AssemblyName": "FlatFootedFix.dll",
+  "EntryMethod": "FlatFootedFix.Main.Load",
+  "HomePage": "https://github.com/Anorexia16/WotR-FlatFootedFix",
+  "Repository": "https://raw.githubusercontent.com/Anorexia16/WotR-FlatFootedFix/main/Repository.json"
+}
